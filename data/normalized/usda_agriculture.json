@@ -1,7 +1,7 @@
 {
   "source_id": "USDA_PUBLIC",
   "source_name": "USDA National Agricultural Statistics Service Quick Stats API",
-  "retrieved_at": "2026-11-21T04:16:30+00:00",
+  "retrieved_at": "2026-12-12T12:29:16+00:00",
   "latest_date": "2026",
   "observations": {
     "WHEAT_CONDITION": {
@@ -166,7 +166,7 @@
       "score": 2,
       "status": "Strong support",
       "interpretation": "Production fell sharply year over year; smaller supply usually supports crop prices.",
-      "records_returned": 245
+      "records_returned": 249
     },
     "COTTON_PROGRESS": {
       "id": "COTTON_PROGRESS",

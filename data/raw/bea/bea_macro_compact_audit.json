@@ -1,6 +1,6 @@
 {
   "sourceId": "BEA_PUBLIC",
-  "retrievedAt": "2026-11-21T04:16:31.156944+00:00",
+  "retrievedAt": "2026-12-12T12:29:17.307780+00:00",
   "tables": [
     {
       "table": "T10101",
@@ -27,7 +27,7 @@
       "table": "T20600",
       "frequency": "M",
       "label": "Personal income and saving",
-      "rowCount": 34782,
+      "rowCount": 34825,
       "status": "ok"
     }
   ],

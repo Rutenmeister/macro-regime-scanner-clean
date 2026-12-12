@@ -1,7 +1,7 @@
 {
   "schemaVersion": "0.28.1",
   "sourceId": "FED_FRED_SELECTED",
-  "retrievedAt": "2026-11-21T04:16:33.511723+00:00",
+  "retrievedAt": "2026-12-12T12:29:20.790561+00:00",
   "seriesAudits": [
     {
       "seriesId": "EFFR",
@@ -10,13 +10,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 6884
+          "rows": 6899
         }
       ],
-      "rowsFetched": 6884,
-      "latestPeriod": "2026-11-19",
-      "latestValue": 3.88,
-      "score": 1
+      "rowsFetched": 6899,
+      "latestPeriod": "2026-12-10",
+      "latestValue": 4.14,
+      "score": 2
     },
     {
       "seriesId": "WALCL",
@@ -25,13 +25,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 1249
+          "rows": 1252
         }
       ],
-      "rowsFetched": 1249,
-      "latestPeriod": "2026-11-18",
-      "latestValue": 6741.452,
-      "score": -1
+      "rowsFetched": 1252,
+      "latestPeriod": "2026-12-09",
+      "latestValue": 6743.107,
+      "score": 1
     },
     {
       "seriesId": "WRESBAL",
@@ -40,13 +40,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 1249
+          "rows": 1252
         }
       ],
-      "rowsFetched": 1249,
-      "latestPeriod": "2026-11-18",
-      "latestValue": 2979.656,
-      "score": 1
+      "rowsFetched": 1252,
+      "latestPeriod": "2026-12-09",
+      "latestValue": 2992.295,
+      "score": 2
     },
     {
       "seriesId": "RRPONTSYD",
@@ -55,12 +55,12 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 6206
+          "rows": 6221
         }
       ],
-      "rowsFetched": 6206,
-      "latestPeriod": "2026-11-20",
-      "latestValue": 0.401,
+      "rowsFetched": 6221,
+      "latestPeriod": "2026-12-11",
+      "latestValue": 0.376,
       "score": 1
     },
     {
@@ -70,13 +70,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 1249
+          "rows": 1252
         }
       ],
-      "rowsFetched": 1249,
-      "latestPeriod": "2026-11-18",
-      "latestValue": 916.613,
-      "score": -1
+      "rowsFetched": 1252,
+      "latestPeriod": "2026-12-09",
+      "latestValue": 867.519,
+      "score": 2
     }
   ],
   "observationCount": 5

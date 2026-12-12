@@ -1,6 +1,6 @@
 {
   "sourceId": "CENSUS_PUBLIC",
-  "retrievedAt": "2026-11-21T04:16:39.545905+00:00",
+  "retrievedAt": "2026-12-12T12:29:31.911239+00:00",
   "seriesAudit": [
     {
       "seriesId": "RSXFS",
@@ -44,7 +44,7 @@
       ],
       "rowsFetched": 802,
       "latestPeriod": "2026-10-01",
-      "latestValue": 1295.0,
+      "latestValue": 1297.0,
       "score": -2
     },
     {
@@ -54,13 +54,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 765
+          "rows": 766
         }
       ],
-      "rowsFetched": 765,
-      "latestPeriod": "2026-09-01",
-      "latestValue": 676.0,
-      "score": -1
+      "rowsFetched": 766,
+      "latestPeriod": "2026-10-01",
+      "latestValue": 701.0,
+      "score": 2
     },
     {
       "seriesId": "DGORDER",
@@ -69,13 +69,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 416
+          "rows": 417
         }
       ],
-      "rowsFetched": 416,
-      "latestPeriod": "2026-09-01",
-      "latestValue": 345672.0,
-      "score": 2
+      "rowsFetched": 417,
+      "latestPeriod": "2026-10-01",
+      "latestValue": 346848.0,
+      "score": 1
     },
     {
       "seriesId": "BOPGSTB",
@@ -84,13 +84,13 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 417
+          "rows": 418
         }
       ],
-      "rowsFetched": 417,
-      "latestPeriod": "2026-09-01",
-      "latestValue": -105047.0,
-      "score": 1
+      "rowsFetched": 418,
+      "latestPeriod": "2026-10-01",
+      "latestValue": -120267.0,
+      "score": -2
     },
     {
       "seriesId": "BUSINV",

@@ -1,7 +1,7 @@
 {
   "sourceId": "FINANCIAL_STRESS_FRED",
   "sourceName": "Federal Reserve / FRED credit and financial-stress public data",
-  "retrievedAt": "2026-11-21T04:16:39.661103+00:00",
+  "retrievedAt": "2026-12-12T12:29:32.047994+00:00",
   "series": {
     "HY_OAS": {
       "seriesId": "BAMLH0A0HYM2",
@@ -13,7 +13,7 @@
         }
       ],
       "status": "ok",
-      "latestDate": "2026-11-19"
+      "latestDate": "2026-12-10"
     },
     "IG_OAS": {
       "seriesId": "BAMLC0A0CM",
@@ -25,7 +25,7 @@
         }
       ],
       "status": "ok",
-      "latestDate": "2026-11-19"
+      "latestDate": "2026-12-10"
     },
     "BBB_OAS": {
       "seriesId": "BAMLC0A4CBBB",
@@ -37,7 +37,7 @@
         }
       ],
       "status": "ok",
-      "latestDate": "2026-11-19"
+      "latestDate": "2026-12-10"
     },
     "NFCI": {
       "seriesId": "NFCI",
@@ -45,11 +45,11 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 2915
+          "rows": 2918
         }
       ],
       "status": "ok",
-      "latestDate": "2026-11-13"
+      "latestDate": "2026-12-04"
     },
     "ANFCI": {
       "seriesId": "ANFCI",
@@ -57,11 +57,11 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 2915
+          "rows": 2918
         }
       ],
       "status": "ok",
-      "latestDate": "2026-11-13"
+      "latestDate": "2026-12-04"
     },
     "STLFSI4": {
       "seriesId": "STLFSI4",
@@ -69,11 +69,11 @@
       "fetchAttempts": [
         {
           "method": "fredgraph_csv",
-          "rows": 1716
+          "rows": 1719
         }
       ],
       "status": "ok",
-      "latestDate": "2026-11-13"
+      "latestDate": "2026-12-04"
     }
   },
   "observationCount": 6,
